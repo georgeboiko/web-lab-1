@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/input.css">
+    <link rel="stylesheet" href="styles/output.css">
+    <title>Lab 1</title>
+</head>
+<body>
+    <header class="app-header">
+        <div class="header1"> Веб-программирование, Лабораторная работа №1, вариант 465244 </div>
+        <a target="_blank" href="https://github.com/georgeboiko" class="header2"> Бойко Георгий Александрович, P3216 </a>
+    </header>
+
+    <div class="screen">
+
+        <div class="main">
+            <div class="input">
+                <div class="input-x">
+                    <div class="input-text"> Выберите X: </div>
+                    <div>
+                        <table class="number-table">
+                            <tr>
+                                <td>
+                                    <input type="checkbox" name="number" value="-3" id="num-3" class="number-checkbox">
+                                    <label for="num-3" class="number-label">-3</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="number" value="-2" id="num-2" class="number-checkbox">
+                                    <label for="num-2" class="number-label">-2</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="number" value="-1" id="num-1" class="number-checkbox">
+                                    <label for="num-1" class="number-label">-1</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <input type="checkbox" name="number" value="0" id="num0" class="number-checkbox">
+                                    <label for="num0" class="number-label">0</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="number" value="1" id="num1" class="number-checkbox">
+                                    <label for="num1" class="number-label">1</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="number" value="2" id="num2" class="number-checkbox">
+                                    <label for="num2" class="number-label">2</label>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <input type="checkbox" name="number" value="3" id="num3" class="number-checkbox">
+                                    <label for="num3" class="number-label">3</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="number" value="4" id="num4" class="number-checkbox">
+                                    <label for="num4" class="number-label">4</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="number" value="5" id="num5" class="number-checkbox">
+                                    <label for="num5" class="number-label">5</label>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="input-y">
+                    <div class="input-text"> Выберите Y: </div>
+                    <div>
+                        <input type="number" class="number-input"
+                        placeholder="Введите число..." id="customNumber" min="-3" max="5">
+                    </div>
+                </div>
+                <div class="input-r">
+                    <div class="input-text"> Выберите R: </div>
+                    <div>
+                        <table class="number-table">
+                            <tr>
+                                <td>
+                                    <input type="checkbox" name="r" value="1" id="r-1" class="number-checkbox">
+                                    <label for="r-1" class="number-label">1</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="r" value="2" id="r-2" class="number-checkbox">
+                                    <label for="r-2" class="number-label">2</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="r" value="3" id="r-3" class="number-checkbox">
+                                    <label for="r-3" class="number-label">3</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="r" value="4" id="r-4" class="number-checkbox">
+                                    <label for="r-4" class="number-label">4</label>
+                                </td>
+                                <td>
+                                    <input type="checkbox" name="r" value="5" id="r-5" class="number-checkbox">
+                                    <label for="r-5" class="number-label">5</label>
+                                </td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <button type="button" class="submit-button"> Проверить </button>
+            </div>
+
+            <div class="image-container">
+                <svg xmlns="http://www.w3.org/2000/svg" class="svg">
+                    <line x1="0" y1="150" x2="300" y2="150" stroke="#000720"></line>
+                    <line x1="150" y1="0" x2="150" y2="300" stroke="#000720"></line>
+
+                    <line x1="270" y1="148" x2="270" y2="152" stroke="#000720"></line>
+                    <text x="265" y="140">R</text>
+                    <line x1="210" y1="148" x2="210" y2="152" stroke="#000720"></line>
+                    <text x="200" y="140">R/2</text>
+                    <line x1="90" y1="148" x2="90" y2="152" stroke="#000720"></line>
+                    <text x="75" y="140">-R/2</text>
+                    <line x1="30" y1="148" x2="30" y2="152" stroke="#000720"></line>
+                    <text x="20" y="140">-R</text>
+
+                    <line x1="148" y1="30" x2="152" y2="30" stroke="#000720"></line>
+                    <text x="156" y="35">R</text>
+                    <line x1="148" y1="90" x2="152" y2="90" stroke="#000720"></line>
+                    <text x="156" y="95">R/2</text>
+                    <line x1="148" y1="210" x2="152" y2="210" stroke="#000720"></line>
+                    <text x="156" y="215">-R/2</text>
+                    <line x1="148" y1="270" x2="152" y2="270" stroke="#000720"></line>
+                    <text x="156" y="275">-R</text>
+
+                    <polygon points="300,150 295,155 295, 145" fill="#000720" stroke="#000720"></polygon>
+                    <polygon points="150,0 145,5 155,5" fill="#000720" stroke="#000720"></polygon>
+
+                    <polygon points="150,150 30,150, 150,210" fill-opacity="0.4" stroke="navy" fill="blue"></polygon>
+                    <rect x="90" y="30" width="60" height="120" fill-opacity="0.4" stroke="navy" fill="blue"></rect>
+                    <path d="M 150 210 A 60 60 0 0 0 210 150 L 150 150 Z" fill-opacity="0.4" stroke="navy" fill="blue"/>
+                </svg>
+            </div>
+        </div>
+
+        <div class="responses-container">
+            <table class="responses-table">
+                <tr>
+                    <th>x</th>
+                    <th>y</th>
+                    <th>r</th>
+                    <th>time</th>
+                    <th>execution time</th>
+                    <th>result</th>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <script type="module" src="scripts/script.js"></script>
+    <script type="module" src="scripts/error.js"></script>
+    <script type="module" src="scripts/interface.js"></script>
+</body>
+</html>
